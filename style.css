@@ -1,0 +1,114 @@
+
+/*Geral*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    background-color: white;
+}
+
+/*cabeçalho do site*/
+.container{
+    margin-top: 60px;
+    width: 800px;
+}
+.flex{
+    display: flex;
+    justify-content: baseline;
+    gap: 200px;
+}
+.container .flex ul{
+    display: flex;
+    justify-content: baseline;
+    gap: 50px;
+}
+.container .flex ul li{
+    list-style-type: none;
+    color:black;
+    font-size: 15px;
+}
+.container .flex ul li:hover{
+    font-size: 16px;
+    text-decoration: underline;
+    text-decoration-color: rgb(0, 151, 0);
+    text-underline-offset: 10px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.container .flex input{
+    color:black;
+    border-color: rgb(0, 151, 0) ;
+    border-radius: 30px;
+    width: 200px;
+    height: 40px;
+
+}
+input::placeholder{
+    font-size: 15px;
+    text-align: center;
+}
+.container .flex img{
+    width: 200px;
+    height: 30px;
+    margin: 0px 400px;
+ 
+}
+/*1parte*/
+
+.container2 .box  h1{
+    color: black;
+    margin: 60px 50px;
+}
+ .box{
+    border-radius: 30px;
+    width: 1000px;
+    height: 1200px;
+    margin: 60px auto;
+    border: solid rgb(146, 146, 146) ;
+    
+}
+
+.box form h3{
+    font-size: 20px;
+    margin-top: 50px;
+}
+form{
+    width: 900px;
+    margin: 0px 55px;
+}
+
+form input{
+  border-radius: 10px;
+  padding: 10px 10px;
+  background-color: rgba(221, 221, 221, 0.432);
+  border: none;
+  margin-top: 20px;
+}
+form input::placeholder{
+    text-align: left;
+    opacity: 1.0;
+}
+form  #razao1{
+    width: 99%;
+}
+form #razao2 ,#razao3,#complemento,#bairro,#cidade,#uf,#cep,#referencia,#tjuridico,#pempresa{
+    width: 49%;
+}
+form #nfantasia{
+    width: 99%;
+}
+form #telefone,#celular,#email,#endereco,#logadouro,#numero,#osocial,#rtributario,#cpsocial{
+    width: 294px;
+}
+form #enviar{
+    padding: 10px 60px;
+    background-color: rgb(83, 83, 255);
+    color: white;
+    margin: 0px 700px;
+}
+i{
+    color: black;
+    width: 100px;
+    height: 100px;
+}
